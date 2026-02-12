@@ -1,0 +1,15 @@
+# Feishu Configuration
+feishu:
+  # Enable/disable Feishu notifications
+  enabled: false
+
+  # Feishu App Credentials
+  # Get these from https://open.feishu.cn/app
+  app_id: "your_app_id_here"
+  app_secret: "your_app_secret_here"
+
+  # Feishu Webhook URL for custom bot
+  webhook_url: "https://open.feishu.cn/open-apis/bot/v2/hook/your_webhook_url_here"
+
+# Notification Settings
+reminder_advance_minutes: 5  # Send reminder N minutes before due time
